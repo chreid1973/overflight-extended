@@ -23,3 +23,9 @@ Set the runtime secret `TEST_TOKEN` to a private random value of at least 24 cha
 The existing `/test.json`, `/diagnostic`, and `/version` endpoints are retained. Video routes support GET, HEAD and single byte ranges; no arbitrary upstream URL inputs or TLS bypass. Video responses are marked private/no-store. Quality fallback covers absent catalog variants only, not runtime decoder or network failures.
 
 Private experimental use only, subject to applicable Cloudflare terms and media rights. No public streaming launch is planned without reviewing those restrictions. The catalog has been structurally validated, but individual assets and the v0.3.0 deployment have not all been runtime-tested.
+
+## v0.4.0: Configuration website
+
+Open the deployed Worker root URL (`/`) to configure a private catalog. Enter your existing runtime `TEST_TOKEN`, choose categories, recorded time of day, quality and individual wallpapers, then copy the generated catalog URL into Overflight. The site defaults to native Overflight quality selection (`quality=auto`); existing API URLs without a quality parameter retain the previous H.264 default.
+
+The catalog endpoint additionally supports `time=day,sunrise,sunset,night`, `ids` (comma-separated catalog IDs to include), and `exclude` (IDs to omit). Filters intersect. `/assets.json` exposes only public catalog metadata, not tokens or proxy URLs. The page uses no external scripts or browser storage. The token is included in authenticated URLs, so keep those URLs private. Existing test, diagnostic and video routes remain available. Visual previews and custom-domain binding are not included in this release. Deployment and browser testing remain required.
