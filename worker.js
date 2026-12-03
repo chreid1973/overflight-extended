@@ -1,4 +1,6 @@
 import catalog from "./catalog.json";
+import page from "./config.html";
+import configScript from "./config-script.txt";
 const sources = {
   appleLegacyHttp: "http://sylvan.apple.com/Aerials/2x/Videos/comp_C001_C005_PS_v01_SDR_PS_20180925_SDR_2K_HEVC.mov",
   appleLegacyHttps: "https://sylvan.apple.com/Aerials/2x/Videos/comp_C001_C005_PS_v01_SDR_PS_20180925_SDR_2K_HEVC.mov",
@@ -88,6 +90,13 @@ function catalogFeed(request, env, url) {
   if (!["h264","1080","1080hdr","4k","4khdr","auto"].includes(mode)) return plain("Invalid quality", 400);
   const scenes = (url.searchParams.get("scene") || "").split(",").filter(Boolean);
   if (scenes.some(s => !["space","nature","beach","city","sea"].includes(s))) return plain("Invalid scene", 400);
+  const times = (url.searchParams.get("time") || "").split(",").filter(Boolean);
+  if (times.some(t => !["day","sunrise","sunset","night"].includes(t))) return plain("Invalid time", 400);
+  const ids = (url.searchParams.get("ids") || "").split(",").filter(Boolean);
+  const excluded = (url.searchParams.get("exclude") || "").split(",").filter(Boolean);
+  const known = new Set(catalog.map(x => x.id));
+  if ([...ids,...excluded].some(id => !known.has(id))) return plain("Invalid wallpaper ID", 400);
+  const include = new Set(ids), exclude = new Set(excluded);
   const videoUrl = (asset, quality) => {
     const fallback = [quality,"1080","h264"].find(q => asset.urls[q]);
     if (!fallback) return "";
@@ -95,7 +104,7 @@ function catalogFeed(request, env, url) {
     target.searchParams.set("key", env.TEST_TOKEN);
     return target.toString();
   };
-  const data = catalog.filter(x => !scenes.length || scenes.includes(x.scene)).map(x => {
+  const data = catalog.filter(x => (!scenes.length || scenes.includes(x.scene)) && (!times.length || times.includes(x.time)) && (!include.size || include.has(x.id)) && !exclude.has(x.id)).map(x => {
     const q = mode === "auto" ? ["1080","1080hdr","4k","4khdr"] : [mode,mode,mode,mode];
     return { title: x.title, location: x.scene, url_1080p: videoUrl(x,q[0]), url_1080p_hdr: videoUrl(x,q[1]), url_4k: videoUrl(x,q[2]), url_4k_hdr: videoUrl(x,q[3]) };
   });
@@ -115,13 +124,16 @@ export default {
     const url = new URL(request.url);
     const path = url.pathname;
     if (path === "/version") {
-      return new Response(JSON.stringify({ version: "0.3.0", phase: "private-catalog-proxy", catalogCount: catalog.length, testTokenConfigured: typeof env.TEST_TOKEN === "string" && env.TEST_TOKEN.length >= 24 }), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+      return new Response(JSON.stringify({ version: "0.4.0", phase: "private-configurator", catalogCount: catalog.length, testTokenConfigured: typeof env.TEST_TOKEN === "string" && env.TEST_TOKEN.length >= 24 }), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
     }
     if (path === "/catalog.json") return catalogFeed(request, env, url);
     if (path.startsWith("/video/")) return serveCatalogVideo(request, env, url);
     if (path === "/test.json" || path === "/test/video.mov") return serveTest(request, env, url);
     if (request.method !== "GET") return new Response("Method not allowed", { status: 405 });
-    if (path === "/") return new Response("Overflight Extended diagnostic. Open /diagnostic to test CDN connectivity.", { headers: { "Content-Type": "text/plain; charset=utf-8" } });
+    const webHeaders = { "Cache-Control": "no-store", "Referrer-Policy": "no-referrer", "X-Content-Type-Options": "nosniff", "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" };
+    if (path === "/") return new Response(page, { headers: { ...webHeaders, "Content-Type": "text/html; charset=utf-8" } });
+    if (path === "/config.js") return new Response(configScript, { headers: { ...webHeaders, "Content-Type": "text/javascript; charset=utf-8" } });
+    if (path === "/assets.json") return new Response(JSON.stringify(catalog.map(({id,title,scene,time}) => ({id,title,scene,time}))), { headers: { ...webHeaders, "Content-Type": "application/json; charset=utf-8" } });
     if (path !== "/diagnostic") return new Response("Not found", { status: 404 });
     const results = await Promise.all(Object.entries(sources).map(([name,url]) => probe(name,url)));
     return new Response(JSON.stringify({ testedAt: new Date().toISOString(), colo: request.cf?.colo ?? null, note: "HTTP response evidence only; TLS internals are not exposed by fetch. Redirects are not followed. Diagnostic requests do not proxy media.", results }, null, 2), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
