@@ -1,0 +1,46 @@
+const sources = {
+  appleLegacyHttp: "http://sylvan.apple.com/Aerials/2x/Videos/comp_C001_C005_PS_v01_SDR_PS_20180925_SDR_2K_HEVC.mov",
+  appleLegacyHttps: "https://sylvan.apple.com/Aerials/2x/Videos/comp_C001_C005_PS_v01_SDR_PS_20180925_SDR_2K_HEVC.mov",
+  appleModernHttps: "https://sylvan.apple.com/itunes-assets/Aerials116/v4/97/e9/06/97e90616-1227-c670-6118-bd5ae991b43b/comp_GMT026_363A_103NC_E1027_KOREA_JAPAN_NIGHT_v18_SDR_PS_20180907_SDR_2K_AVC.mov",
+  control: "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+};
+
+async function probe(name, url) {
+  const start = Date.now();
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 10000);
+  try {
+    const response = await fetch(url, {
+      method: "GET", redirect: "manual",
+      headers: { Range: "bytes=0-1023", "Accept-Encoding": "identity" },
+      signal: controller.signal
+    });
+    const result = {
+      name, url, status: response.status,
+      location: response.headers.get("location"),
+      contentType: response.headers.get("content-type"),
+      contentLength: response.headers.get("content-length"),
+      contentRange: response.headers.get("content-range"),
+      acceptRanges: response.headers.get("accept-ranges"),
+      rangeHonored: response.status === 206 && !!response.headers.get("content-range"),
+      elapsedMs: Date.now() - start
+    };
+    // Do not relay or download the full video, even if Range is ignored.
+    if (response.body) await response.body.cancel();
+    return result;
+  } catch (error) {
+    return { name, url, error: String(error), elapsedMs: Date.now() - start };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+export default {
+  async fetch(request) {
+    const path = new URL(request.url).pathname;
+    if (request.method !== "GET") return new Response("Method not allowed", { status: 405 });
+    if (path === "/") return new Response("Overflight Extended diagnostic. Open /diagnostic to test CDN connectivity.", { headers: { "Content-Type": "text/plain; charset=utf-8" } });
+    if (path !== "/diagnostic") return new Response("Not found", { status: 404 });
+    const results = await Promise.all(Object.entries(sources).map(([name,url]) => probe(name,url)));
+    return new Response(JSON.stringify({ testedAt: new Date().toISOString(), colo: request.cf?.colo ?? null, note: "HTTP response evidence only; TLS internals are not exposed by fetch. Redirects are not followed. No media is proxied.", results }, null, 2), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+  }
+};
