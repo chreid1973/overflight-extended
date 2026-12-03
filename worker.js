@@ -1,3 +1,4 @@
+import catalog from "./catalog.json";
 const sources = {
   appleLegacyHttp: "http://sylvan.apple.com/Aerials/2x/Videos/comp_C001_C005_PS_v01_SDR_PS_20180925_SDR_2K_HEVC.mov",
   appleLegacyHttps: "https://sylvan.apple.com/Aerials/2x/Videos/comp_C001_C005_PS_v01_SDR_PS_20180925_SDR_2K_HEVC.mov",
@@ -47,6 +48,9 @@ async function serveTest(request, env, url) {
     const uri = video.toString();
     return new Response(JSON.stringify([{ title: "Korea and Japan Night - proxy test", location: "Space", url_1080p: uri, url_1080p_hdr: uri, url_4k: uri, url_4k_hdr: uri }]), { headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
   }
+  return streamVideo(request, sources.appleModernHttps);
+}
+async function streamVideo(request, upstreamUrl) {
   if (!["GET", "HEAD"].includes(request.method)) return plain("Method not allowed", 405);
   const headers = new Headers({ "Accept-Encoding": "identity" });
   const range = request.headers.get("Range");
@@ -58,7 +62,7 @@ async function serveTest(request, env, url) {
     if (request.headers.has(name)) headers.set(name, request.headers.get(name));
   }
   try {
-    const upstream = await fetch(sources.appleModernHttps, { method: request.method, headers, redirect: "manual", cf: { cacheTtl: 0 } });
+    const upstream = await fetch(upstreamUrl, { method: request.method, headers, redirect: "manual", cf: { cacheTtl: 0 } });
     if (![200, 206, 304, 416].includes(upstream.status)) {
       if (upstream.body) await upstream.body.cancel();
       return plain("Upstream returned " + upstream.status, 502);
@@ -68,10 +72,42 @@ async function serveTest(request, env, url) {
       const value = upstream.headers.get(name);
       if (value !== null) out.set(name, value);
     }
-    return new Response(upstream.body, { status: upstream.status, headers: out });
+    return new Response(request.method === "HEAD" || upstream.status === 304 ? null : upstream.body, { status: upstream.status, headers: out });
   } catch (error) {
     return plain("Upstream connection failed", 502);
   }
+}
+
+function authorized(env, url) {
+  return typeof env.TEST_TOKEN === "string" && env.TEST_TOKEN.length >= 24 && url.searchParams.get("key") === env.TEST_TOKEN;
+}
+function catalogFeed(request, env, url) {
+  if (!authorized(env, url)) return plain("Not found", 404);
+  if (request.method !== "GET") return plain("Method not allowed", 405);
+  const mode = url.searchParams.get("quality") || "h264";
+  if (!["h264","1080","1080hdr","4k","4khdr","auto"].includes(mode)) return plain("Invalid quality", 400);
+  const scenes = (url.searchParams.get("scene") || "").split(",").filter(Boolean);
+  if (scenes.some(s => !["space","nature","beach","city","sea"].includes(s))) return plain("Invalid scene", 400);
+  const videoUrl = (asset, quality) => {
+    const fallback = [quality,"1080","h264"].find(q => asset.urls[q]);
+    if (!fallback) return "";
+    const target = new URL("/video/" + asset.id + "/" + fallback + ".mov", url.origin);
+    target.searchParams.set("key", env.TEST_TOKEN);
+    return target.toString();
+  };
+  const data = catalog.filter(x => !scenes.length || scenes.includes(x.scene)).map(x => {
+    const q = mode === "auto" ? ["1080","1080hdr","4k","4khdr"] : [mode,mode,mode,mode];
+    return { title: x.title, location: x.scene, url_1080p: videoUrl(x,q[0]), url_1080p_hdr: videoUrl(x,q[1]), url_4k: videoUrl(x,q[2]), url_4k_hdr: videoUrl(x,q[3]) };
+  });
+  return new Response(JSON.stringify(data), { headers: { "Content-Type":"application/json; charset=utf-8", "Cache-Control":"private, no-store" } });
+}
+async function serveCatalogVideo(request, env, url) {
+  if (!authorized(env,url)) return plain("Not found",404);
+  const match = /^\/video\/([a-f0-9-]+)\/(h264|1080|1080hdr|4k|4khdr)\.mov$/.exec(url.pathname);
+  const asset = match && catalog.find(x => x.id === match[1]);
+  const upstream = asset && asset.urls[match[2]];
+  if (!upstream) return plain("Not found",404);
+  return streamVideo(request,upstream);
 }
 
 export default {
@@ -79,8 +115,10 @@ export default {
     const url = new URL(request.url);
     const path = url.pathname;
     if (path === "/version") {
-      return new Response(JSON.stringify({ version: "0.2.1", phase: "single-video-proxy", testTokenConfigured: typeof env.TEST_TOKEN === "string" && env.TEST_TOKEN.length >= 24 }), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+      return new Response(JSON.stringify({ version: "0.3.0", phase: "private-catalog-proxy", catalogCount: catalog.length, testTokenConfigured: typeof env.TEST_TOKEN === "string" && env.TEST_TOKEN.length >= 24 }), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
     }
+    if (path === "/catalog.json") return catalogFeed(request, env, url);
+    if (path.startsWith("/video/")) return serveCatalogVideo(request, env, url);
     if (path === "/test.json" || path === "/test/video.mov") return serveTest(request, env, url);
     if (request.method !== "GET") return new Response("Method not allowed", { status: 405 });
     if (path === "/") return new Response("Overflight Extended diagnostic. Open /diagnostic to test CDN connectivity.", { headers: { "Content-Type": "text/plain; charset=utf-8" } });
