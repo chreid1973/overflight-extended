@@ -34,13 +34,55 @@ async function probe(name, url) {
     clearTimeout(timer);
   }
 }
+
+const plain = (message, status = 200) => new Response(message, { status, headers: { "Cache-Control": "no-store", "Content-Type": "text/plain; charset=utf-8" } });
+async function serveTest(request, env, url) {
+  const token = env.TEST_TOKEN;
+  if (!token || token.length < 24) return plain("Test disabled: configure TEST_TOKEN (at least 24 characters).", 503);
+  if (url.searchParams.get("key") !== token) return plain("Not found", 404);
+  if (url.pathname === "/test.json") {
+    if (request.method !== "GET") return plain("Method not allowed", 405);
+    const video = new URL("/test/video.mov", url.origin);
+    video.searchParams.set("key", token);
+    const uri = video.toString();
+    return new Response(JSON.stringify([{ title: "Korea and Japan Night - proxy test", location: "Space", url_1080p: uri, url_1080p_hdr: uri, url_4k: uri, url_4k_hdr: uri }]), { headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
+  }
+  if (!["GET", "HEAD"].includes(request.method)) return plain("Method not allowed", 405);
+  const headers = new Headers({ "Accept-Encoding": "identity" });
+  const range = request.headers.get("Range");
+  if (range) {
+    if (!/^bytes=(?:[0-9]+-[0-9]*|-[0-9]+)$/.test(range)) return plain("Only a single byte range is supported", 400);
+    headers.set("Range", range);
+  }
+  for (const name of ["If-Range", "If-None-Match", "If-Modified-Since"]) {
+    if (request.headers.has(name)) headers.set(name, request.headers.get(name));
+  }
+  try {
+    const upstream = await fetch(sources.appleModernHttps, { method: request.method, headers, redirect: "manual", cf: { cacheTtl: 0 } });
+    if (![200, 206, 304, 416].includes(upstream.status)) {
+      if (upstream.body) await upstream.body.cancel();
+      return plain("Upstream returned " + upstream.status, 502);
+    }
+    const out = new Headers({ "Cache-Control": "private, no-store", "X-Content-Type-Options": "nosniff" });
+    for (const name of ["Content-Type", "Content-Length", "Content-Range", "Accept-Ranges", "ETag", "Last-Modified", "Content-Encoding"]) {
+      const value = upstream.headers.get(name);
+      if (value !== null) out.set(name, value);
+    }
+    return new Response(upstream.body, { status: upstream.status, headers: out });
+  } catch (error) {
+    return plain("Upstream connection failed", 502);
+  }
+}
+
 export default {
-  async fetch(request) {
-    const path = new URL(request.url).pathname;
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const path = url.pathname;
+    if (path === "/test.json" || path === "/test/video.mov") return serveTest(request, env, url);
     if (request.method !== "GET") return new Response("Method not allowed", { status: 405 });
     if (path === "/") return new Response("Overflight Extended diagnostic. Open /diagnostic to test CDN connectivity.", { headers: { "Content-Type": "text/plain; charset=utf-8" } });
     if (path !== "/diagnostic") return new Response("Not found", { status: 404 });
     const results = await Promise.all(Object.entries(sources).map(([name,url]) => probe(name,url)));
-    return new Response(JSON.stringify({ testedAt: new Date().toISOString(), colo: request.cf?.colo ?? null, note: "HTTP response evidence only; TLS internals are not exposed by fetch. Redirects are not followed. No media is proxied.", results }, null, 2), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+    return new Response(JSON.stringify({ testedAt: new Date().toISOString(), colo: request.cf?.colo ?? null, note: "HTTP response evidence only; TLS internals are not exposed by fetch. Redirects are not followed. Diagnostic requests do not proxy media.", results }, null, 2), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
   }
 };
