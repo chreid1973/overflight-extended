@@ -9,7 +9,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT026_363A_103NC_E1027_KOREA_JAPAN_NIGHT_v18_HDR_PS_20180907_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT026_363A_103NC_E1027_KOREA_JAPAN_NIGHT_v18_SDR_PS_20180907_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT026_363A_103NC_E1027_KOREA_JAPAN_NIGHT_v18_HDR_PS_20180907_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "03ec0f5e-cca8-4e0a-9fec-5bd1ce151182",
@@ -21,7 +22,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT110_112NC_364D_1054_AURORA_ANTARTICA__COMP_FINAL_v34_PS_HDR_20181107_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT110_112NC_364D_1054_AURORA_ANTARTICA__COMP_FINAL_v34_PS_SDR_20181107_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT110_112NC_364D_1054_AURORA_ANTARTICA__COMP_FINAL_v34_PS_HDR_20181107_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunrise"
   },
   {
     "id": "1088217c-1410-4cf7-bde9-8f573a4dbcd9",
@@ -33,7 +35,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A105_C002_v06_HDR_FINAL_25062018_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A105_C002_v06_SDR_FINAL_25062018_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A105_C002_v06_HDR_FINAL_25062018_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "12318ccb-3f78-43b7-a854-efdcce5312cd",
@@ -45,7 +48,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT306_139NC_139J_3066_CALI_TO_VEGAS_v08_HDR_PS_20180824_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT306_139NC_139J_3066_CALI_TO_VEGAS_v08_SDR_PS_20180824_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT306_139NC_139J_3066_CALI_TO_VEGAS_v08_HDR_PS_20180824_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "2f72bc1e-3d76-456c-81eb-842eba488c27",
@@ -57,7 +61,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A103_C002_0205DG_v12_HDR_FINAL_20180706_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A103_C002_0205DG_v12_SDR_FINAL_20180706_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A103_C002_0205DG_v12_HDR_FINAL_20180706_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "3c4678e4-4d3d-4a40-8817-77752aea62eb",
@@ -69,7 +74,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A050_C004_1027V8_v16_HDR_FINAL_20180706_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A050_C004_1027V8_v16_SDR_FINAL_20180706_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A050_C004_1027V8_v16_HDR_FINAL_20180706_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "4f881f8b-a7d9-4fdb-a917-17bf6ac5a589",
@@ -81,7 +87,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT308_139K_142NC_CARIBBEAN_DAY_v09_HDR_PS_FINAL_22062018_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT308_139K_142NC_CARIBBEAN_DAY_v09_SDR_FINAL_22062018_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT308_139K_142NC_CARIBBEAN_DAY_v09_HDR_PS_FINAL_22062018_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "6324f6eb-e0f1-468f-ac2e-a983ebddd53b",
@@ -93,7 +100,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT329_113NC_396B_1105_CHINA_v04_HDR_FINAL_20180706_F900F2700_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT329_113NC_396B_1105_CHINA_v04_SDR_FINAL_20180706_F900F2700_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT329_113NC_396B_1105_CHINA_v04_HDR_FINAL_20180706_F900F2700_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "63c042f0-90ef-4a95-b7cc-cc9a64bf8421",
@@ -105,7 +113,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A001_C004_1207W5_v23_HDR_FINAL_20180706_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A001_C004_1207W5_v23_SDR_FINAL_20180706_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A001_C004_1207W5_v23_HDR_FINAL_20180706_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "64d11dab-3b57-4f14-ad2f-e59a9282fa44",
@@ -117,7 +126,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A001_C001_120530_v04_HDR_FINAL_20180706_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A001_C001_120530_v04_SDR_FINAL_20180706_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A001_C001_120530_v04_HDR_FINAL_20180706_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "737e9e24-49be-4104-9b72-f352de1ad2bf",
@@ -129,7 +139,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT314_139M_170NC_NORTH_AMERICA_AURORA__COMP_v22_HDR_20181206_v12CC_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT314_139M_170NC_NORTH_AMERICA_AURORA__COMP_v22_SDR_20181206_v12CC_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT314_139M_170NC_NORTH_AMERICA_AURORA__COMP_v22_HDR_20181206_v12CC_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunrise"
   },
   {
     "id": "7719b48a-2005-4011-9280-2f64eec6fd91",
@@ -141,7 +152,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A114_C001_0305OT_v10_HDR_FINAL_22062018_Bert_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A114_C001_0305OT_v10_SDR_FINAL_22062018_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A114_C001_0305OT_v10_HDR_FINAL_22062018_Bert_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "78911b7e-3c69-47ad-b635-9c2486f6301d",
@@ -153,7 +165,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A105_C003_0212CT_FLARE_v10_HDR_PS_FINAL_20180711_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A105_C003_0212CT_FLARE_v10_SDR_PS_FINAL_20180711_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A105_C003_0212CT_FLARE_v10_HDR_PS_FINAL_20180711_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunrise"
   },
   {
     "id": "7c643a39-c0b2-4ba0-8bc2-2eaa47cc580e",
@@ -165,7 +178,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT329_117NC_401C_1037_IRELAND_TO_ASIA_v48_HDR_PS_FINAL_20180725_F0F6300_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT329_117NC_401C_1037_IRELAND_TO_ASIA_v48_SDR_PS_FINAL_20180725_F0F6300_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT329_117NC_401C_1037_IRELAND_TO_ASIA_v48_HDR_PS_FINAL_20180725_F0F6300_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunrise"
   },
   {
     "id": "81337355-e156-4242-aaf4-711768d30a54",
@@ -177,7 +191,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT060_117NC_363D_1034_AUSTRALIA_v35_HDR_PS_FINAL_20180831_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT060_117NC_363D_1034_AUSTRALIA_v35_SDR_PS_FINAL_20180731_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT060_117NC_363D_1034_AUSTRALIA_v35_HDR_PS_FINAL_20180831_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "87060ec2-d006-4102-98cc-3005c68bb343",
@@ -189,7 +204,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A351_C001_v06_HDR_PS_FINAL_20180725_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A351_C001_v06_SDR_PS_20180725_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A351_C001_v06_HDR_PS_FINAL_20180725_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "a837fa8c-c643-4705-ae92-074efdd067f7",
@@ -201,7 +217,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT312_162NC_139M_1041_AFRICA_NIGHT_v14_HDR_FINAL_20180706_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT312_162NC_139M_1041_AFRICA_NIGHT_v14_SDR_FINAL_20180706_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT312_162NC_139M_1041_AFRICA_NIGHT_v14_HDR_FINAL_20180706_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "b1b5ddc5-73c8-4920-8133-bacce38a08de",
@@ -213,7 +230,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT307_136NC_134K_8277_NY_NIGHT_01_v25_HDR_PS_20180907_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT307_136NC_134K_8277_NY_NIGHT_01_v25_SDR_PS_20180907_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT307_136NC_134K_8277_NY_NIGHT_01_v25_HDR_PS_20180907_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "d5cfb2ff-5f8c-4637-816b-3e42fc1229b8",
@@ -225,7 +243,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A108_C001_v09_HDR_PS_FINAL_22062018_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A108_C001_v09_SDR_FINAL_22062018_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A108_C001_v09_HDR_PS_FINAL_22062018_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "e556bbc5-d0a0-4db1-ac77-bc76e4a526f4",
@@ -237,7 +256,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A009_C001_010181A_v09_HDR_PS_FINAL_20180725_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A009_C001_010181A_v09_SDR_PS_FINAL_20180725_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A009_C001_010181A_v09_HDR_PS_FINAL_20180725_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "e5db138a-f04e-4619-b896-de5cb538c534",
@@ -249,7 +269,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT329_113NC_396B_1105_ITALY_TO_ASIA_v03_HDR_PS_20180824_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT329_113NC_396B_1105_ITALY_v03_SDR_FINAL_20180706_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GMT329_113NC_396B_1105_ITALY_TO_ASIA_v03_HDR_PS_20180824_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "f439b0a7-d18c-4b14-9681-6520e6a74fe9",
@@ -261,7 +282,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A083_C002_1130KZ_v04_HDR_PS_FINAL_20180725_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A083_C002_1130KZ_v04_SDR_PS_FINAL_20180725_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A083_C002_1130KZ_v04_HDR_PS_FINAL_20180725_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "001c94ae-2ba4-4e77-a202-f7de60e8b1c8",
@@ -273,7 +295,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LW_L001_C006_PSNK_DENOISE_v02_HDR_FINAL_20180709_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LW_L001_C006_PSNK_DENOISE_v02_SDR_PS_FINAL_20180709_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LW_L001_C006_PSNK_DENOISE_v02_HDR_FINAL_20180709_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "044ad56c-a107-41b2-90cc-e60ccacfbcf5",
@@ -285,7 +308,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_C003_C003_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_C003_C003_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_C003_C003_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "0c747c29-4bf8-43f6-a5cc-2e012e555341",
@@ -297,7 +321,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/S003_C020_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/S003_C020_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/S003_C020_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "12e0343d-2cd9-48ea-ab57-4d680fb6d0c7",
@@ -309,7 +334,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H007_C003_PS_v01_HDR_PS_20180925_HDR_2K_tuned.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H007_C003_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H007_C003_PS_v01_HDR_PS_20180925_HDR_4K_tuned.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "22162a9b-db90-4517-867c-c676bc3e8e95",
@@ -321,7 +347,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_C004_C003_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_C004_C003_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_C004_C003_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "258a6797-cc13-4c3a-ab35-4f25ca3bf474",
@@ -333,7 +360,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H004_C009_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H004_C009_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H004_C009_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "25a6cfb2-3570-4448-b114-244a4e454b7a",
@@ -345,7 +373,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P006_C002_UHD_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P006_C002_UHD_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P006_C002_UHD_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "2f17fcce-6cca-4afa-a08a-c50bf9812da5",
@@ -357,7 +386,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I005_C008_CROP_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I005_C008_CROP_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I005_C008_CROP_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "2f52e34c-39d4-4ab1-9025-8f7141faa720",
@@ -369,7 +399,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GL_G002_C002_PSNK_v03_HDR_PS_20180925_HDR_2K_tuned.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GL_G002_C002_PSNK_v03_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GL_G002_C002_PSNK_v03_HDR_PS_20180925_HDR_4K_tuned.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "3954a7c4-51ec-4abc-aba3-6757ac91c7cf",
@@ -381,7 +412,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/S005_C015_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/S005_C015_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/S005_C015_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "3d729cfc-9000-48d3-a052-c5bd5b7a6842",
@@ -393,7 +425,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H012_C009_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H012_C009_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H012_C009_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "4109d42a-d717-46a7-a9a2-fe53a82b25c0",
@@ -405,7 +438,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y011_C001_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y011_C001_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y011_C001_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "499995fa-e51a-4ace-8dfd-bdf8aff6c943",
@@ -417,7 +451,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H005_C012_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H005_C012_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H005_C012_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "5c987900-ad53-469c-8210-cabbccddfcae",
@@ -429,7 +464,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P001_C005_UHD_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P001_C005_UHD_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P001_C005_UHD_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "8002c4c8-c611-4894-a068-3d3a3c03472a",
@@ -441,7 +477,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G010_C026_UHD_HDR_v02_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G010_C026_UHD_SDR_v02_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G010_C026_UHD_HDR_v02_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "81ca5acd-e682-4d8b-a948-0f147eb6ed4f",
@@ -453,7 +490,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y003_C009_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y003_C009_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y003_C009_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "82bd33c9-b6d2-47e7-9c42-aa3b7758921a",
@@ -465,7 +503,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H004_C007_PS_v02_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H004_C007_PS_v02_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_H004_C007_PS_v02_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "8590d0c5-e344-4fac-a39a-fd7bc652aeda",
@@ -477,7 +516,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C004_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C004_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C004_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "8acf5d77-b22c-416f-b12a-72fb35e2834f",
@@ -489,7 +529,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I004_C014_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I004_C014_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I004_C014_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "8d04d70f-738b-441d-8d43-af46b2bf8062",
@@ -501,7 +542,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y011_C008_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y011_C008_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y011_C008_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "9ccb8297-e9f5-4699-ae1f-890cfbd5e29c",
@@ -513,7 +555,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_CH_C002_C005_PSNK_v05_HDR_FINAL_20180709_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_CH_C002_C005_PSNK_v05_SDR_PS_FINAL_20180709_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_CH_C002_C005_PSNK_v05_HDR_FINAL_20180709_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "ae0115ae-c53b-4db9-b12f-ca4b7b630cc9",
@@ -525,7 +568,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G009_C014_UHD_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G009_C014_UHD_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G009_C014_UHD_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "afa22c08-a486-4ce8-9a13-e355b6c38559",
@@ -537,7 +581,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LW_L001_C003__PSNK_DENOISE_v04_HDR_PS_FINAL_20180803_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LW_L001_C003__PSNK_DENOISE_v04_SDR_PS_FINAL_20180803_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LW_L001_C003__PSNK_DENOISE_v04_HDR_PS_FINAL_20180803_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "b004358b-5a27-42e5-b49e-93fc100b2371",
@@ -549,7 +594,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P005_C002_UHD_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P005_C002_UHD_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P005_C002_UHD_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "b876b645-3955-420e-99df-60139e451cf3",
@@ -561,7 +607,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_CH_C007_C011_PSNK_v02_HDR_FINAL_20180709_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_CH_C007_C011_PSNK_v02_SDR_PS_FINAL_20180709_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_CH_C007_C011_PSNK_v02_HDR_FINAL_20180709_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "b8f204ce-6024-49ab-85f9-7ca2f6dcd226",
@@ -573,7 +620,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GL_G004_C010_PSNK_v04_HDR_FINAL_20180709_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GL_G004_C010_PSNK_v04_SDR_PS_FINAL_20180709_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GL_G004_C010_PSNK_v04_HDR_FINAL_20180709_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunrise"
   },
   {
     "id": "d5e76230-81a3-4f65-a1ba-51b8caded625",
@@ -585,7 +633,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_CH_C007_C004_PSNK_v02_HDR_FINAL_20180709_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_CH_C007_C004_PSNK_v02_SDR_PS_FINAL_20180709_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_CH_C007_C004_PSNK_v02_HDR_FINAL_20180709_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "dad82dce-f3ae-4aec-8a79-1694d412fc0a",
@@ -597,7 +646,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y009_C015_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y009_C015_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y009_C015_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "dd266e1f-5df2-4cdb-a2eb-26ce35664657",
@@ -609,7 +659,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G008_C015_UHD_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G008_C015_UHD_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G008_C015_UHD_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "dde50c77-b7cb-4488-9eb1-d1b13bf21ffe",
@@ -621,7 +672,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C008_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C008_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C008_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "e161929c-0819-4bc2-8359-550c081c7d54",
@@ -633,7 +685,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/S006_C007_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/S006_C007_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/S006_C007_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "e334a6d2-7145-47c8-9b00-c20ded08b2d5",
@@ -645,7 +698,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G007_C004_UHD_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G007_C004_UHD_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G007_C004_UHD_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "e487c6ef-b3fb-427b-a2be-8cba60f902f0",
@@ -657,7 +711,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y005_C003_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y005_C003_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y005_C003_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "e540dee6-4c40-42c8-9ccc-d4cb0fad7d7b",
@@ -669,7 +724,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y002_C013_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y002_C013_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y002_C013_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "e54d5afe-f362-4d48-a20d-f2c21d2b5330",
@@ -681,7 +737,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C011_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C011_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C011_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "e5799a24-1949-4e66-a17b-b5eb05f28c5d",
@@ -693,7 +750,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y004_C015_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y004_C015_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/Y004_C015_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "e5d58cc2-3c52-4206-9da2-427dc88b5896",
@@ -705,7 +763,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P007_C027_UHD_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P007_C027_UHD_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/P007_C027_UHD_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "ee01f02d-1413-436c-ab05-410f224a5b7b",
@@ -717,7 +776,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GL_G010_C006_PSNK_NOSUN_v12_HDR_FINAL_20180709_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GL_G010_C006_PSNK_NOSUN_v12_SDR_PS_FINAL_20180709_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_GL_G010_C006_PSNK_NOSUN_v12_HDR_FINAL_20180709_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "f0236ec5-ee72-4058-a6ce-1f7d2e8253bf",
@@ -729,7 +789,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_C001_C005_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_C001_C005_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_C001_C005_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "f9518d54-04a7-4793-8666-cfc114d73ce5",
@@ -741,7 +802,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C015_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C015_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/I003_C015_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "f9f918cd-e15f-4f01-a326-84a44650c5c9",
@@ -753,7 +815,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G009_C003_UHD_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G009_C003_UHD_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/G009_C003_UHD_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "00ba71cd-2c54-415a-a68a-8358e677d750",
@@ -765,7 +828,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D002_C003_PSNK_v04_HDR_PS_20180914_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D002_C003_PSNK_v04_SDR_PS_20180914_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D002_C003_PSNK_v04_HDR_PS_20180914_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "024891de-b7f6-4187-bfe0-e6d237702ef0",
@@ -777,7 +841,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/HK_H004_C013_2K_HDR_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/HK_H004_C013_4K_SDR_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/HK_H004_C013_4K_HDR_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "29bdf297-eb43-403a-8719-a78da11a2948",
@@ -789,7 +854,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A007_C017_01156B_v02_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A007_C017_01156B_v02_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A007_C017_01156B_v02_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "35693aea-f8c4-4a80-b77d-c94b20a68956",
@@ -801,7 +867,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A005_C009_PSNK_ALT_v09_HDR_PS_20180914_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A005_C009_PSNK_ALT_v09_SDR_PS_201809134_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A005_C009_PSNK_ALT_v09_HDR_PS_20180914_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "3ba0cfc7-e460-4b59-a817-b97f9ebb9b89",
@@ -813,7 +880,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N008_C009_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N008_C009_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N008_C009_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "3e94ae98-eaf2-4b09-96e3-452f46bc114e",
@@ -825,7 +893,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A015_C018_0128ZS_v03_HDR_PS_FINAL_20180710_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A015_C018_0128ZS_v03_SDR_PS_FINAL_20180709__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A015_C018_0128ZS_v03_HDR_PS_FINAL_20180710_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "3ffa2a97-7d28-49ea-aa39-5bc9051b2745",
@@ -837,7 +906,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D001_C005_COMP_PSNK_v12_HDR_PS_20180912_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D001_C005_COMP_PSNK_v12_SDR_PS_20180912_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D001_C005_COMP_PSNK_v12_HDR_PS_20180912_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "44166c39-8566-4eca-bd16-43159429b52f",
@@ -849,7 +919,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N013_C004_PS_v01_HDR_PS_20180925_F1970F7193_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N013_C004_PS_v01_SDR_PS_20180925_F1970F7193_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N013_C004_PS_v01_HDR_PS_20180925_F1970F7193_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "4ad99907-9e76-408d-a7fc-8429ff014201",
@@ -861,7 +932,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_1223LV_FLARE_v21_HDR_PS_FINAL_20180710_F0F5700_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_1223LV_FLARE_v21_SDR_PS_FINAL_20180709_F0F5700_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_1223LV_FLARE_v21_HDR_PS_FINAL_20180710_F0F5700_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "58754319-8709-4ab0-8674-b34f04e7ffe2",
@@ -873,7 +945,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L010_C006_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L010_C006_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L010_C006_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "640dfb00-fbb9-45da-9444-9f663859f4bc",
@@ -885,7 +958,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N008_C003_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N008_C003_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N008_C003_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "72b4390d-df1d-4d51-b179-229bbaefff2c",
@@ -897,7 +971,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A013_C012_0122D6_CC_v01_HDR_PS_FINAL_20180710_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A013_C012_0122D6_CC_v01_SDR_PS_FINAL_20180709_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A013_C012_0122D6_CC_v01_HDR_PS_FINAL_20180710_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "7f4c26c2-67c2-4c3a-8f07-8a7bf6148c97",
@@ -909,7 +984,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L004_C011_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L004_C011_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L004_C011_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "840fe8e4-d952-4680-b1a7-ac5baca2c1f8",
@@ -921,7 +997,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N003_C006_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N003_C006_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_N003_C006_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "85ce77bf-3413-4a7b-9b0f-732e96229a73",
@@ -933,7 +1010,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A012_C014_1223PT_v53_HDR_PS_FINAL_20180710_F0F8700_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A012_C014_1223PT_v53_SDR_PS_FINAL_20180709_F0F8700_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A012_C014_1223PT_v53_HDR_PS_FINAL_20180710_F0F8700_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunrise"
   },
   {
     "id": "876d51f4-3d78-4221-8ad2-f9e78c0fd9b9",
@@ -945,7 +1023,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D008_C010_PSNK_v21_HDR_PS_20180914_F0F16157_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D008_C010_PSNK_v21_SDR_PS_20180914_F0F16157_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D008_C010_PSNK_v21_HDR_PS_20180914_F0F16157_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "89b1643b-06dd-4dec-b1b0-774493b0f7b7",
@@ -957,7 +1036,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A009_C009_PSNK_v02_HDR_FINAL_20180709_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A009_C009_PSNK_v02_SDR_PS_FINAL_20180709_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A009_C009_PSNK_v02_HDR_FINAL_20180709_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "92e48de9-13a1-4172-b560-29b4668a87ee",
@@ -969,7 +1049,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A008_C004_ALTB_ED_FROM_FLAME_RETIME_v46_HDR_PS_20180917_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A008_C004_ALTB_ED_FROM_FLAME_RETIME_v46_SDR_PS_20180917_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A008_C004_ALTB_ED_FROM_FLAME_RETIME_v46_HDR_PS_20180917_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "9680b8eb-ce2a-4395-af41-402801f4d6a6",
@@ -981,7 +1062,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D011_C010_PSNK_DENOISE_v19_HDR_PS_20180914_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D011_C010_PSNK_DENOISE_v19_SDR_PS_20180914_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D011_C010_PSNK_DENOISE_v19_HDR_PS_20180914_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "a5aaff5d-8887-42bb-8afd-867ef557ed85",
@@ -993,7 +1075,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L007_C007_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L007_C007_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L007_C007_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "c8559883-6f3e-4af2-8960-903710cd47b7",
@@ -1005,7 +1088,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_HK_H004_C010_PSNK_v08_HDR_PS_20181009_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_HK_H004_C010_PSNK_v08_SDR_PS_20181009_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_HK_H004_C010_PSNK_v08_HDR_PS_20181009_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "ce279831-1ca7-4a83-a97b-ff1e20234396",
@@ -1017,7 +1101,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A006_C008_PSNK_ALL_LOGOS_v10_HDR_PS_FINAL_20180801_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A006_C008_PSNK_ALL_LOGOS_v10_SDR_PS_FINAL_20180801_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A006_C008_PSNK_ALL_LOGOS_v10_HDR_PS_FINAL_20180801_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "de851e6d-c2be-4d9f-ab54-0f9ce994dc51",
@@ -1029,7 +1114,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A006_C003_1219EE_CC_v01_HDR_PS_FINAL_20180710_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A006_C003_1219EE_CC_v01_SDR_PS_FINAL_20180709_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A006_C003_1219EE_CC_v01_HDR_PS_FINAL_20180710_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "e991ac0c-f272-44d8-88f3-05f44edfe3ae",
@@ -1041,7 +1127,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D001_C001_PSNK_v06_HDR_PS_20180824_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D001_C001_PSNK_v06_SDR_PS_20180824_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_DB_D001_C001_PSNK_v06_HDR_PS_20180824_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "e99fa658-a59a-4a2d-9f3b-58e7bdc71a9a",
@@ -1053,7 +1140,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_HK_B005_C011_PSNK_v16_HDR_PS_20180914_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_HK_B005_C011_PSNK_v16_SDR_PS_20180914_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_HK_B005_C011_PSNK_v16_HDR_PS_20180914_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "ec67726a-8212-4c5e-83cf-8412932740d2",
@@ -1065,7 +1153,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A006_C004_v01_HDR_FINAL_PS_20180730_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A006_C004_v01_SDR_FINAL_PS_20180730_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A006_C004_v01_HDR_FINAL_PS_20180730_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "ee533fbd-90ae-419a-ad13-d7a60e2015d6",
@@ -1077,7 +1166,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A008_C007_011550_CC_v01_HDR_PS_FINAL_20180710_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A008_C007_011550_CC_v01_SDR_PS_FINAL_20180709_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_A008_C007_011550_CC_v01_HDR_PS_FINAL_20180710_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunrise"
   },
   {
     "id": "f5804dd6-5963-40da-9fa0-39c0c6e6def9",
@@ -1089,7 +1179,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A011_C003_DGRN_LNFIX_STAB_v57_HDR_PS_20181002_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A011_C003_DGRN_LNFIX_STAB_v57_SDR_PS_20181002_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_LA_A011_C003_DGRN_LNFIX_STAB_v57_HDR_PS_20181002_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "f604af56-ea77-4960-aef7-82533cc1a8b3",
@@ -1101,7 +1192,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L012_C002_PS_v01_HDR_PS_20180925_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L012_c002_PS_v01_SDR_PS_20180925_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_L012_C002_PS_v01_HDR_PS_20180925_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "fe8e1f9d-59ba-4207-b626-28e34d810d0a",
@@ -1113,7 +1205,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_HK_H004_C008_PSNK_v19_HDR_PS_20180914_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_HK_H004_C008_PSNK_v19_SDR_PS_20180914_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/comp_HK_H004_C008_PSNK_v19_HDR_PS_20180914_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "149e7795-dbda-4f5d-b39a-14712f841118",
@@ -1125,7 +1218,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_TH_803_A001_8_HDR_20191031_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_TH_803_A001_8_SDR_20191031_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_TH_803_A001_8_HDR_20191031_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "27a37b0f-738d-4644-a7a4-e33e7a6c1175",
@@ -1137,7 +1231,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/DL_B002_C011_HDR_20191122_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/DL_B002_C011_SDR_20191122_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/DL_B002_C011_HDR_20191122_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "2b30e324-e4ff-4cc1-ba45-a958c2d2b2ec",
@@ -1149,7 +1244,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A018_C029_HDR_20190812_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A018_C029_SDR_20190812_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A018_C029_HDR_20190812_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "3716dd4b-01c0-4f5b-8dd6-db771ec472fb",
@@ -1161,7 +1257,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/FK_U009_C004_HDR_20191220_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/FK_U009_C004_SDR_20191220_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/FK_U009_C004_HDR_20191220_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "537a4dab-83b0-4b66-bcd1-05e5dbb4a268",
@@ -1173,7 +1270,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A014_C023_HDR_20190717_F240F3709_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A014_C023_SDR_20190717_F240F3709_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A014_C023_HDR_20190717_F240F3709_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "581a4f1a-2b6d-468c-a1be-6f473f06d10b",
@@ -1185,7 +1283,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A012_C031_HDR_20190726_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A012_C031_SDR_20190726_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A012_C031_HDR_20190726_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "58c75c62-3290-47b8-849c-56a583173570",
@@ -1197,7 +1296,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/MEX_A006_C008_HDR_20190923_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/MEX_A006_C008_SDR_20190923_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/MEX_A006_C008_HDR_20190923_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "6143116d-03bb-485e-864e-a8cf58acf6f1",
@@ -1209,7 +1309,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/KP_A010_C002_HDR_20190717_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/KP_A010_C002_SDR_20190717_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/KP_A010_C002_HDR_20190717_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "687d03a2-18a5-4181-8e85-38f3a13409b9",
@@ -1221,7 +1322,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A014_C008_HDR_20190719_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A014_C008_SDR_20190719_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/BO_A014_C008_HDR_20190719_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "82175c1f-153c-4ec8-ae37-2860ea828004",
@@ -1233,7 +1335,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/RS_A008_C010_HDR_20191218_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/RS_A008_C010_SDR_20191218_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/RS_A008_C010_HDR_20191218_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "83c65c90-270c-4490-9c69-f51fe03d7f06",
@@ -1245,7 +1348,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/SE_A016_C009_HDR_20190717_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/SE_A016_C009_SDR_20190717_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/SE_A016_C009_HDR_20190717_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "8c31b06f-91a4-4f7c-93ed-56146d7f48b9",
@@ -1257,7 +1361,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_TH_804_A001_8_HDR_20191031_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_TH_804_A001_8_SDR_20191031_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_TH_804_A001_8_HDR_20191031_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "ba4eca11-592f-4727-9221-d2a32a16eb28",
@@ -1269,7 +1374,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/PA_A001_C007_HDR_20190719_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/PA_A001_C007_SDR_20190717_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/PA_A001_C007_HDR_20190719_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "c6dc4e54-1130-44f8-af6f-a551d8e8a181",
@@ -1281,7 +1387,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/AK_A004_C012_HDR_20191217_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/AK_A004_C012_SDR_20191217_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/AK_A004_C012_HDR_20191217_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "c7ad3d0a-7edf-412c-a237-b3c9d27381a1",
@@ -1293,7 +1400,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_AK_A003_C014_HDR_20191028_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_AK_A003_C014_SDR_20191113_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_AK_A003_C014_HDR_20191028_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "ce9b5d5b-b6e7-47c5-8c04-59bf182e98fb",
@@ -1305,7 +1413,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/CR_A009_C007_HDR_20191113_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/CR_A009_C007_SDR_20191113_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/CR_A009_C007_HDR_20191113_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "dd47d8e1-cb66-4c12-bfea-2adb0d8d1e2e",
@@ -1317,7 +1426,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_WH_D004_L014_HDR_20191031_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_WH_D004_L014_SDR_20191031_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_WH_D004_L014_HDR_20191031_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "e580e5a5-0888-4be8-a4ca-f74a18a643c3",
@@ -1329,7 +1439,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/PA_A002_C009_HDR_20190730_ALT02_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/PA_A002_C009_SDR_20190730_ALT01_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/PA_A002_C009_HDR_20190730_ALT02_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "eb3f48e7-d30f-4079-858f-1a61331d5026",
@@ -1341,7 +1452,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_CA_A016_C002_HDR_20191114_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_CA_A016_C002_SDR_20191114_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/g201_CA_A016_C002_HDR_20191114_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "ec3dc957-d4c2-4732-aace-7d0c0f390ec8",
@@ -1353,7 +1465,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/conform_PA_A010_C007_HDR_2019070_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/PA_A010_C007_SDR_20190717_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/conform_PA_A010_C007_HDR_2019070_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "night"
   },
   {
     "id": "f07cc61b-30fc-4614-bdad-3240b61f6793",
@@ -1365,7 +1478,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/PA_A004_C003_HDR_20190719_HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/PA_A004_C003_SDR_20190719_SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/5f/8d/d7/5f8dd7a6-37aa-cf2f-8b06-931ea6a4054f/PA_A004_C003_HDR_20190719_HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "f390fe3b-fa61-483d-badc-2447f89951ba",
@@ -1377,7 +1491,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W014_C018_F01_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W014_C018_F01_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W014_C018_F01_4K_DoVi.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "4a3590ec-ff30-41e7-85fe-210ff6112917",
@@ -1389,7 +1504,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C010_F01_2K_DoVi_cut2.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C010_F01_4K_HEVC_cut2.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C010_F01_4K_DoVi_cut2.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "473c2fdc-0b75-497a-b1fe-aa1863c9c885",
@@ -1401,7 +1517,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C006_F01_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C006_F01_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C006_F01_4K_DoVi.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "aa5e82b9-289a-480c-a14b-242989107275",
@@ -1413,7 +1530,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R010_C003_F02_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R010_C003_F02_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R010_C003_F02_4K_DoVi.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "97447d85-960c-4b2a-a101-048284d95853",
@@ -1425,7 +1543,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R013_C039_F01_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R013_C039_F01_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R013_C039_F01_4K_DoVi.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "8a57476a-e177-4aad-b317-643f681584e1",
@@ -1437,7 +1556,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R006_C013_S05_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R006_C013_S05_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R006_C013_S05_4K_DoVi.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "15a8bc97-45ac-45dc-9af9-313808c578bc",
@@ -1449,7 +1569,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R004_C012_F01_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R004_C012_F01_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R004_C012_F01_4K_DoVi.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "ab7fc3c3-8853-45cd-ab6e-89f0985c2922",
@@ -1461,7 +1582,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C065_S04_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C065_S04_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C065_S04_4K_DoVi.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "47bc0599-72e7-43c4-8be1-cbce2432e2a5",
@@ -1473,7 +1595,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M013_C012_F01_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M013_C012_F01_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M013_C012_F01_4K_DoVi.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "7530c83c-8f7b-42c6-bb71-5fa2ed070bec",
@@ -1485,7 +1608,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C005_F02_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C005_F02_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C005_F02_4K_DoVi.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "100858d2-fe01-4b70-8e2d-3fcf20afe6b5",
@@ -1497,7 +1621,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M007_C007_F02_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M007_C007_F02_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M007_C007_F02_4K_DoVi.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "1a17ed86-9e0d-4df2-8cf3-5ab5db67a348",
@@ -1509,7 +1634,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C023_S04_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C023_S04_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C023_S04_4K_DoVi.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "d759828b-4bab-456b-ad75-225ba238f925",
@@ -1521,7 +1647,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C009_F01_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C009_F01_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C009_F01_4K_DoVi.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "a168628e-11ee-4456-ad66-e7e3e47d1b21",
@@ -1533,7 +1660,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M005_C017_F01_2K_DoVi.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M005_C017_F01_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M005_C017_F01_4K_DoVi.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "5929f26f-992d-4729-afcc-bcdf23d15c32",
@@ -1545,7 +1673,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0010_flamecomp_v0007.00735687_edit__HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0010_flamecomp_v0007.00735687_edit__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0010_flamecomp_v0007.00735687_edit__HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "73120738-3d8d-47e7-b6e9-8aac4d352577",
@@ -1557,7 +1686,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0020_flamecomp_v0003.00776567__HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0020_flamecomp_v0003.00776567__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0020_flamecomp_v0003.00776567__HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "9c77ac8c-b23d-4ed9-abd5-73d3cad38317",
@@ -1569,7 +1699,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0040_flamecomp_v0006.00789786__HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0040_flamecomp_v0006.00789786__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0040_flamecomp_v0006.00789786__HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "b13d40fc-c033-436d-a197-185900ec3552",
@@ -1581,7 +1712,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0060_flamecomp_v0003.00815886__HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0060_flamecomp_v0003.00815886__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0060_flamecomp_v0003.00815886__HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "20633c28-ff90-4c54-b828-bb7f1669f7b4",
@@ -1593,7 +1725,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0070_flamecomp_v0008.00289423__HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0070_flamecomp_v0008.00289423__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0070_flamecomp_v0008.00289423__HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "8a51aae4-6ed6-432b-a222-4081d1f29d24",
@@ -1605,7 +1738,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0080_flamecomp_v0004.00853686__HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0080_flamecomp_v0004.00853686__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0080_flamecomp_v0004.00853686__HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   },
   {
     "id": "0fa98ca1-0005-4c98-8dcf-8be7a6b159ce",
@@ -1617,7 +1751,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0090_flamecomp_v0007.00872132__HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0090_flamecomp_v0007.00872132__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0090_flamecomp_v0007.00872132__HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "4e9fe515-65b1-4677-b1a0-cab75bda1480",
@@ -1629,7 +1764,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0100_flamecomp_v0002.00880232__HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0100_flamecomp_v0002.00880232__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0100_flamecomp_v0002.00880232__HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "b6461ecc-44f5-4bc9-877f-484a605d0d10",
@@ -1641,7 +1777,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0110_flamecomp_v0002.00896432__HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0110_flamecomp_v0002.00896432__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0110_flamecomp_v0002.00896432__HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "a63179a7-bc32-4307-89f0-112694889a03",
@@ -1653,7 +1790,8 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0120_flamecomp_v0011.00400416__HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0120_flamecomp_v0011.00400416__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0120_flamecomp_v0011.00400416__HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "day"
   },
   {
     "id": "a92e4a3f-9bfc-4772-b3a7-025b54ab1d3d",
@@ -1665,6 +1803,7 @@
       "1080hdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0130_flamecomp_v0002.00193199__HDR_2K_HEVC.mov",
       "4k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0130_flamecomp_v0002.00193199__SDR_4K_HEVC.mov",
       "4khdr": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0130_flamecomp_v0002.00193199__HDR_4K_HEVC.mov"
-    }
+    },
+    "time": "sunset"
   }
 ]
