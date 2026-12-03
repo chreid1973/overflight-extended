@@ -78,6 +78,9 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname;
+    if (path === "/version") {
+      return new Response(JSON.stringify({ version: "0.2.1", phase: "single-video-proxy", testTokenConfigured: typeof env.TEST_TOKEN === "string" && env.TEST_TOKEN.length >= 24 }), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+    }
     if (path === "/test.json" || path === "/test/video.mov") return serveTest(request, env, url);
     if (request.method !== "GET") return new Response("Method not allowed", { status: 405 });
     if (path === "/") return new Response("Overflight Extended diagnostic. Open /diagnostic to test CDN connectivity.", { headers: { "Content-Type": "text/plain; charset=utf-8" } });
