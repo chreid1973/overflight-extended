@@ -7,3 +7,7 @@ workers_dev = true
 type = "Text"
 globs = ["**/*.html", "**/*.txt"]
 fallthrough = true
+
+[[routes]]
+pattern = "overflight.3hpm.ca"
+custom_domain = true
